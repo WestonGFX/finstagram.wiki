@@ -1,6 +1,6 @@
 # finstagram
 
-Go here for my live web app (NOW OFFLINE DUE TO HEROKU DELETING FREE ACCOUNTS): https://stormy-waters-50580.herokuapp.com/
+Go here for my live web app (NOW OFFLINE DUE TO HEROKU DELETING FREE ACCOUNTS. Had to delete readme.md also): https://stormy-waters-50580.herokuapp.com/
 
 ------For Developers-------
 
